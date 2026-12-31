@@ -31,6 +31,8 @@
       w + ', ' + letters(+h.day) + ' ב' + h.month.replace(/^ב/, '') + ' ' + letters(+h.year) + ', ' + dmy(iso);
   } catch (e) { /* the page works without today's date */ }
 
+  if (!document.getElementById('rows')) return; // the stories page has no times
+
   // Stay on this Shabbat until it ends, then move to the next one.
   var next = (window.SHABBAT || []).filter(function (s) { return s.x > iso || (s.x === iso && s.t[0][2] > clock); })[0];
   if (!next) { if (window.SHABBAT) document.querySelector('.board').hidden = true; return; }

@@ -73,3 +73,43 @@ footer a{color:inherit}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 tbody th{white-space:nowrap}
 @media (max-width:360px){.top{font-size:.875rem}.board-head,th,td,.note{padding-inline:12px}thead th{font-size:.875rem}}
+
+.tabs{display:flex;gap:10px}
+.tabs a{padding:9px 20px;border-radius:12px;border:2px solid rgba(255,247,227,.55);color:var(--cream);font-weight:700;text-decoration:none;background:rgba(4,36,92,.45)}
+.tabs a:hover{background:var(--night)}
+.tabs [aria-current]{background:var(--gold);border-color:var(--gold);color:var(--night)}
+
+.stories .hero{padding-bottom:56px}
+.stories .mori{max-width:330px}
+.stories h1{font-size:clamp(3.4rem,9vw,6.4rem)}
+.kind{display:inline-block;padding:1px 12px;border-radius:8px;background:var(--night);color:var(--cream);font-size:1rem;font-weight:700}
+.key{display:flex;flex-wrap:wrap;gap:10px 34px;margin-block:30px 0}
+.key div{display:flex;align-items:baseline;gap:10px}
+.key dd{margin:0}
+.chap{padding-top:54px}
+.chap h2{font-size:clamp(2.1rem,5vw,3.1rem);color:#b8430b}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
+.card{display:flex;gap:18px;align-items:flex-start;padding:22px;background:#fff;border:3px solid var(--ink);border-radius:18px;scroll-margin-top:20px}
+.card svg{flex:none;width:96px;height:96px;padding:12px;border-radius:50%;background:#bfe0f7}
+.card:nth-child(3n+2) svg{background:#ffe3a3}
+.card:nth-child(3n) svg{background:#f9cdb4}
+.card .txt{flex:1;min-width:0;align-self:stretch;display:flex;flex-direction:column;align-items:flex-start}
+.card h3{margin:0 0 6px;font:800 1.75rem/1.1 Frank,serif;color:var(--night)}
+.card p{margin-top:10px}
+.card .ask{padding:10px 14px;border-radius:10px;background:#fff0c4}
+.card .src{margin-top:auto;padding-top:12px;font-size:1rem;line-height:1.4;color:#4d5a77}
+.card:first-child:nth-last-child(odd){grid-column:1/-1}
+.card:first-child:nth-last-child(odd) svg{width:190px;height:190px;padding:24px}
+.end{padding-block:44px 56px;font-weight:700}
+@media (max-width:720px){
+ .tabs{justify-content:center;padding-bottom:14px}
+ .stories .hero{padding-bottom:36px}
+ .stories .mori{width:min(48vw,210px)}
+ .stories h1{font-size:clamp(2.6rem,14vw,4.4rem)}
+ .chap{padding-top:42px}
+ .cards{grid-template-columns:1fr;gap:16px}
+ .card,.card:first-child:nth-last-child(odd){display:block;padding:18px}
+ .card svg,.card:first-child:nth-last-child(odd) svg{float:left;width:84px;height:84px;padding:10px;margin:0 12px 6px 0}
+ .card .txt{display:block}
+}
+.card h3{text-wrap:balance}
