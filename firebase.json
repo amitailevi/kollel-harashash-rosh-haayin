@@ -1,2 +1,6 @@
-{"hosting":{"public":".","ignore":["firebase.json","**/.*","**/.*/**"],"cleanUrls":true,
-"headers":[{"source":"**","headers":[{"key":"X-Content-Type-Options","value":"nosniff"}]}]}}
+{"hosting":[
+{"site":"kollel-harashash-rosh-haayin","public":".","ignore":["firebase.json","midrashiya/**","tools/**","**/.*","**/.*/**"],"cleanUrls":true,
+"headers":[{"source":"**","headers":[{"key":"X-Content-Type-Options","value":"nosniff"}]}]},
+{"site":"harashash","public":"midrashiya","ignore":["**/.*","**/.*/**"],"cleanUrls":true,
+"headers":[{"source":"**","headers":[{"key":"X-Content-Type-Options","value":"nosniff"}]}]}
+]}
